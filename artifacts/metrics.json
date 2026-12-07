@@ -1,0 +1,15 @@
+{
+  "location": "Synthetic Demo Region",
+  "data_file": "covid_demo.csv",
+  "observations": 1693,
+  "first_date": "2022-04-19",
+  "last_observed_date": "2026-12-06",
+  "forecast_days": 30,
+  "lookback_days": 28,
+  "epochs_trained": 14,
+  "device": "cpu",
+  "test_mae_cases": 93.27,
+  "test_rmse_cases": 99.56,
+  "baseline_7day_mae_cases": 51.77,
+  "note": "MAE/RMSE are one-step-ahead test metrics on the held-out final 15% of the time series. Forecasts are model estimates, not medical advice."
+}
